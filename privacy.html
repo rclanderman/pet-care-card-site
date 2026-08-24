@@ -38,13 +38,12 @@
       <h2>PDF generation and sharing</h2>
       <p>Care cards and emergency cards are generated on your device. When you choose Share, iOS presents its native share sheet and you decide whether to send or save the file. The share destination and PDF content are not sent to Pet Care Card analytics.</p>
 
-      <h2>Anonymous product analytics</h2>
-      <p>Release builds may use event-only product analytics to understand whether setup and sharing are useful. Analytics is disabled in development builds unless explicitly enabled for verification.</p>
-      <p>Analytics events use a locally generated anonymous identifier and only approved event names and small enum or boolean properties. Events do not include names, phone numbers, addresses, free-text care instructions, medications, allergies, veterinary names, reminder content, photos, PDF content, clipboard data, precise location, advertising identifiers, session replay, or autocapture data.</p>
-      <p>If enabled in a release build, analytics is sent to the configured PostHog region. The release configuration will identify the provider and region accurately before publication.</p>
+      <h2>Analytics</h2>
+      <p>Analytics is disabled in the initial release. Pet Care Card does not send product-usage events or a device analytics identifier to a third-party analytics service in this release.</p>
+      <p>If a later release enables analytics, this policy will be updated before that release to identify the provider, region, data collected, and user choices accurately.</p>
 
       <h2>Deleting local data</h2>
-      <p>You can choose <strong>Delete all local data</strong> in More. The app cancels scheduled local notifications, removes stored pet-care data from the device, and clears the local anonymous analytics identifier. If analytics events were already sent, deletion does not retract those previously transmitted event records.</p>
+      <p>You can choose <strong>Delete all local data</strong> in More. The app cancels scheduled local notifications, removes stored pet-care data from the device, and clears any local analytics identifier if one exists from a prior configuration.</p>
 
       <h2>Support and changes</h2>
       <p>For support, visit the <a href="support">Pet Care Card support page</a>. We may update this policy when the app's data practices change.</p>
